@@ -352,7 +352,7 @@ An immediate proposal to Intentionally Draw a Game or Match, accepted unanimousl
 
 _Examples:_
 
-- _Alice proposes an intentional Draw, but Bob rejects it. Bob, Charlie, and Dani may not agree to use their interaction to eliminate Alice and then intentionally Draw the Game. They would be exchanging game actions for a Draw._
+- _Alice proposes an intentional Draw, but Bob rejects it. Alice, Charlie, and Dani may not agree to use their interaction to eliminate Bob and then intentionally Draw the Game. They would be exchanging game actions for a Draw._
 - _Alice and Bob agree not to attack each other this turn. This is allowed because they are not exchanging those actions for a Game or Match result._
 
 **2.5D** In Multiplayer Tournaments, when **Intentionally Drawing a Game** during a **Single Elimination** or otherwise untimed Round, there may be some restrictions in place to prevent the repetition of this process from extending the Tournament indefinitely. Check [Appendix B - Time Limits](#appendix-b--time-limits) for the recommended restrictions.
