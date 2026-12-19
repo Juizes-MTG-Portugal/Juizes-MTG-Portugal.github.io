@@ -1088,7 +1088,11 @@ Bribery and wagering disrupt the integrity of the tournament and are strictly fo
 
 In-game agreements that do not exchange actions for a Game or Match result, such as agreeing not to attack one another this turn, are not Bribery. They may still be investigated as Collusion under [4.2 Unsporting Conduct - Major](#42-unsporting-conduct--major).
 
-_Example: Alice asks Bob and Charlie to use their interaction to eliminate Dani in exchange for agreeing to intentionally Draw afterward. This is Bribery because they are exchanging Game actions for a Draw, even though no outside reward is offered._
+_Examples:_
+
+- _Alice asks Bob and Charlie to use their interaction to eliminate Dani in exchange for agreeing to intentionally Draw afterward. This is Bribery because they are exchanging Game actions for a Draw, even though no outside reward is offered._
+- _Alice's hand is known to all Players and, with the current board state, she can win the Game on her next turn. Alice offers to hold back the actions that would win her the Game if the other Players agree to take, or not to take, specific Game actions. This is not Bribery because Game actions are being exchanged for other Game actions, not for a Game or Match result._
+- _Alice has been eliminated from the Game without any deal being involved. Bob, Charlie, and Dani then unanimously agree to intentionally Draw the Game. This is not Bribery because no Game actions were exchanged for the Draw, and Alice no longer has a say in that decision (see [section 2.5 of the Multiplayer Addendum to the Magic Tournament Rules](https://juizes-mtg-portugal.github.io/multiplayer-addendum-mtr#25-conceding-or-intentionally-drawing-games-or-matches))._
 
 # Credit
 
