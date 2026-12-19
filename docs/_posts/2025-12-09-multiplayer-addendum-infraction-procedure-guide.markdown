@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Multiplayer Addendum to the Infraction Procedure Guide"
-date: 2025-12-09 1:00:00 +0000
+date: 2026-11-25 1:00:00 +0000
 categories: unofficial documents multiplayer competitive
 permalink: multiplayer-addendum-ipg
 ---
@@ -313,11 +313,22 @@ Shuffles performed by a judge as part of a remedy are not considered shuffles fo
 
 **Policy Additions**
 
-**2.1A. Definition** In Multiplayer Tournaments, since there are multiple opponents, for triggered abilities that require its controller to choose targets, **including 'target opponent'**, modes or other choices made when the ability is put onto the stack, the controller must announce those choices before they next pass priority. This is a change from Head-to-Head Tournaments, where the target opponent is obvioulsy defined.
+**2.1A. Definition** In Multiplayer Tournaments, because there are multiple opponents, if a triggered ability requires its controller to choose targets (including "target opponent"), modes, or other choices when it is put onto the stack, the controller must announce those choices before next passing priority. This differs from Head-to-Head Tournaments, where the target opponent is automatically assumed.
 
-**2.1A. Additional Remedy** In Multiplayer Tournaments, since there are multiple opponents, **the decisions** that would be made by "the opponent" _(when and if the missed trigger is put on the stack / resolves)_, are **instead made by a majority vote** of the opponents. If no majority decision is reached _(perhaps because one opponent was eliminated and there is an even number of opponents)_, the final decision will be made by a randomly chosen opponent.
+**2.1A. Additional Remedy** In Multiplayer Tournaments, whenever the standard remedy refers to a decision made by **"the opponent"**, that decision requires **unanimous agreement** among all active opponents of the player who missed the trigger:
 
-**2.1A. Note** In Multiplayer Tournaments, Judges and Players must be on the lookout for situations where the Player that committed the infraction is benefiting from the opponent's decision, which in some corner cases can be a sign of collusion and / or cheating. Keep in mind that given the nuances of multiplayer, sometimes opponents will legitimately choose an option that benefits the Player that committed the infraction.
+* **Generally beneficial triggers** (triggers whose resolution would typically benefit their controller): All opponents must unanimously agree to put the triggered ability onto the stack (or, for delayed zone-change triggers, agree on when to resolve it). **If they do not reach a unanimous decision, the trigger remains missed (or, for delayed zone-change triggers, resolves at the start of the next phase)**.
+* **Generally detrimental triggers** (triggers whose resolution would typically harm or penalize their controller): All opponents must unanimously agree **not** to put the triggered ability onto the stack. **If they do not reach a unanimous decision, the triggered ability is put onto the stack in the appropriate position if possible, or on the bottom of the stack.**
+
+This applies to:
+
+> If the triggered ability is a delayed triggered ability that undoes a zone change (including token creation) caused by the effect that created the delayed triggered ability, **the opponent** chooses whether to resolve the ability the next time a player would get priority or when a player would get priority at the start of the next phase. The new zone does not need to be the same as the one the card was originally moved from.
+
+and:
+
+> If the triggered ability isn’t covered by the previous paragraphs, **the opponent** chooses whether the triggered ability is added to the stack. If it is, it’s inserted at the appropriate place on the stack if possible or on the bottom of the stack. No player may make choices for the triggered ability involving objects that would not have been legal choices when the ability should have triggered. For example, if the ability instructs a player to sacrifice a creature, that player can't sacrifice a creature that wasn't on the battlefield when the ability should have triggered.
+
+**2.1A. Note** In Multiplayer Tournaments, temporary alliances are a normal part of gameplay, and opponents who wished to help the player who missed a trigger had the opportunity to point it out before it was missed. Requiring unanimity ensures that a player (and any temporary allies) cannot easily bypass the penalty of missing a trigger unless every opponent agrees. Even so, judges and players should remain alert for situations where opponents' decisions suggest collusion and/or cheating rather than legitimate in-game strategy.
 
 ## 2.3. Game Play Error — Hidden Card Error
 
@@ -984,6 +995,49 @@ the offense is repeated at a later time, the penalty is Disqualification and rem
 
 **4.2F. Upgrade**: In Multiplayer Tournaments, if it is determined that a player performed a Spite Play while aware it was not permitted, or they acted with malicious intent, the penalty is Disqualification.
 
+## 4.3 Unsporting Conduct - Improperly Determining a Winner
+
+<details markdown="0">
+  <summary><strong>Original policy</strong></summary>
+  <blockquote>
+    <strong style="float:right; border: 1px solid black; padding: 0px 15px;">Match Loss</strong>
+    <p>
+      <strong>Definition</strong>
+    </p>
+    <p>
+      A player uses or offers to use a method that is not part of the current game (including actions not legal in the current game) to determine the outcome of a game or match.
+    </p>
+    <p>
+      If the player was aware that what they were doing was against the rules, the infraction is Unsporting Conduct – Cheating
+    </p>
+    <p>
+      <strong>Examples</strong>
+    </p>
+    <ol>
+      <li>As time is called, two players about to draw roll a die to determine the winner.</li>
+      <li>A player offers to flip a coin to determine the winner of a match.</li>
+      <li>Two players arm wrestle to determine the winner of the match.</li>
+      <li>Two players play rock-paper-scissors to decide if they should play the match or draw.</li>
+      <li>Two players compare the converted mana costs of the top cards of their libraries to determine the winner of a game at the end of extra turns.</li>
+      <li>Two players reveal cards from the top of their libraries to see “who would win” after extra turns.</li>
+      <li>A player says “Oh no, we’re going to draw, that is terrible for us.  If only there were something we could do about it.”</li>
+    </ol>
+    <p>
+      <strong>Philosophy</strong>
+    </p>
+    <p>Using an outside-the-game method to determine a winner compromises the integrity of the tournament.</p>
+    <p>Matches that result in a draw due to time are expected to be reported as such and are not excluded from this penalty if the players use an illegal method to determine the outcome.</p>
+  </blockquote>
+</details>
+
+**Policy Additions** 
+
+**4.3A. Definition** In Multiplayer Tournaments, not respecting a rule that limits the number of Games played in a Match is also Unsporting Conduct - Improperly Determining a Winner.
+
+**4.3A. Examples**
+
+1. In the Swiss portion of a Multiplayer Tournament with the requirement of playing a single Game, players agree to Draw and one of them suggests that since they still have 45 minutes left on the Round timer, that they should play another Game to determine the winner.
+
 ## 4.4. Unsporting Conduct — Bribery and Wagering
 
 <details markdown="0">
@@ -1034,7 +1088,7 @@ Bribery and wagering disrupt the integrity of the tournament and are strictly fo
 
 In-game agreements that do not exchange actions for a Game or Match result, such as agreeing not to attack one another this turn, are not Bribery. They may still be investigated as Collusion under [4.2 Unsporting Conduct - Major](#42-unsporting-conduct--major).
 
-_Example: Alice asks Bob, and Charlie to use their interaction to eliminate Dani in exchange for agreeing to intentionally Draw afterward. This is Bribery because they are exchanging game actions for a Draw, even though no outside reward is offered._
+_Example: Alice asks Bob and Charlie to use their interaction to eliminate Dani in exchange for agreeing to intentionally Draw afterward. This is Bribery because they are exchanging Game actions for a Draw, even though no outside reward is offered._
 
 # Credit
 
