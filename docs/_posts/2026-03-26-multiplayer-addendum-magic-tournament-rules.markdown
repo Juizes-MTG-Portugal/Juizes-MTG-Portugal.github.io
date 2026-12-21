@@ -358,6 +358,7 @@ _Examples:_
 
 - _Alice proposes an intentional Draw, but Bob rejects it. Alice, Charlie, and Dani may not agree to use their interaction to eliminate Bob and then intentionally Draw the Game. They would be exchanging Game actions for a Draw._
 - _Alice and Bob agree not to attack each other this turn. This is allowed because they are not exchanging those actions for a Game or Match result._
+- _Charlie offers to stop Dani's win attempt if Alice and Bob agree that none of them will attempt to win until time is called. This is not allowed: an agreement to withhold actions until the Round ends is an exchange of Game actions for a Draw, even though the word "Draw" is never used. The same offer limited to a specific duration, such as until Charlie's next turn, is allowed._
 
 **2.5D** In Multiplayer Tournaments, when **Intentionally Drawing a Game** during a **Single Elimination** or otherwise untimed Round, there may be some restrictions in place to prevent the repetition of this process from extending the Tournament indefinitely. Check [Appendix B - Time Limits](#appendix-b--time-limits) for the recommended restrictions.
 
@@ -795,10 +796,12 @@ When proposing intentional draws, Players can discuss the terms and reveal hands
 - _Alice is presenting a win, Bob has an answer, but passes priority since they see that Diane has untapped lands, and they believe Charles has an answer. Since Charles passes priority to Diane, **it's not acceptable** that Bob reveals the answer from their hand at this point with the expectation that Diane taps a land in order for Bob to get the priority back._
 - _Alice is presenting a win, Bob has an answer, but notices that Diane has a Thrasios, Triton Hero, and available mana to activate it. **It is acceptable** that before passing priority, Bob reminds Diane that they can Draw a card to find an answer._
 - _Alice is presenting a win, Bob has a win next turn and this is known information. **It’s not acceptable** that Charles attempts to coerce a Player into intentionally drawing: “If you don’t want to Draw, then I will cast Silence and you lose to Bob” or “You have to accept the Draw, or else we will kill you and we Draw anyway”._
-- _Alice is presenting a win, Bob has a win next turn and this is known information. **It is acceptable** that Charles attempts to politely reason with the Players, without threatening to hand over the win to Bob: Alice, I have this Silence. Do you want to Draw? No? Ok." - "What about you, Bob and Diane? Are you ok with making a deal to kill Alice and Draw afterwards? It would be better if Alice accepted the Draw, since Bob can break the deal and we might end up losing the Game instead of everyone drawing”._
+- _Alice is presenting a win, Bob has a win next turn and this is known information. Alice refuses to Draw. **It's not acceptable** that Charles proposes to Bob and Diane a deal to eliminate Alice and Draw afterwards, even politely. That is an exchange of Game actions for a Game result (see **2.5C**)._
+- _Alice is presenting a win, Bob has a win next turn and this is known information. **It is acceptable** that Charles attempts to politely reason with the Players, without threatening to hand over the win to Bob: Alice, I have this Silence. Do you want to Draw? No? Ok." - "Bob, if I stop Alice, will you hold back your win attempt until my next turn?”._
 
 **Collusion**: _Colluding with an Opponent in order to benefit them in the Tournament._
 
+Collusion shares its foundation with Bribery (see **2.5C**): a result, or the Game actions that lead to it, is obtained in exchange for a personal relationship, such as friendship or team loyalty, instead of a reward.
 Collusion typically occurs when a Player intentionally takes an action that is detrimental to themselves in order to benefit an Opponent.
 It's not Collusion if the action is a result of a unintentional strategical error.
 Although players can share hidden information freely with one another, such act can be considered when investigating for Collusion.
@@ -822,6 +825,8 @@ It's not Spite Play if the action is a result of a unintentional strategical err
 - _Alice is presenting a win that makes use of Bob's existing permanents in order to function. Bob activates their Necropotence enough times so that they lose the Game. Bob hopes that the Game ends in a Draw, and as such this is not a Spite Play._
 
 In Multiplayer Tournaments, sometimes it will surface the idea that a Player is "Kingmaking" another Player. This notion of Kingmaking is only problematic if it falls under the category of Collusion or Spite Play. Otherwise, it can be a simple unintentional strategical error, and that's not regulated by Judges.
+
+Collusion, Spite Play, and plays suspected of being part of a deal that exchanges Game actions for a result (see **2.5C**) are all investigated with the same test: the Judge asks the Player to explain the strategic reasoning behind the suspicious play. A Player who can explain how the play makes sense as part of their own plan to reach their best outcome in the Game or the Tournament has not committed an infraction, even if the plan is a poor one. A Player who cannot justify the play, or whose reasoning relies on a personal relationship, an agreement about the result, or resentment towards an Opponent, has committed Collusion, Bribery, or Spite Play respectively.
 
 When investigating these matters, Judges need to take special attention to not reveal strategic information to Players at the table. An Opponent can potentially accuse a Player of Spite Play or Collusion in order to extract strategically relevant information from the Judge's ruling, for example:
 
