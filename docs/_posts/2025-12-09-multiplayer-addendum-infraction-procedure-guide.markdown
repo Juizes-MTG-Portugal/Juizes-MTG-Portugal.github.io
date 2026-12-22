@@ -1084,7 +1084,7 @@ Bribery and wagering disrupt the integrity of the tournament and are strictly fo
 
 **Policy Additions**
 
-**4.4A. Philosophy** In Multiplayer Tournaments, a Game or Match result must be decided by play, with each Player pursuing their own best outcome. Bribery is the starting point for every infraction that breaks this principle: a result, or the Game actions that lead to it, is obtained in exchange for something other than play. What is given in exchange defines the infraction:
+**4.4A. Philosophy** In Multiplayer Tournaments, a Game or Match result must be decided by competing with opponents in the game of Magic, with each Player pursuing their own best outcome. Bribery is the starting point for every infraction that breaks this principle: a result, or the Game actions that lead to it, is obtained in exchange for something other than competing. What is given in exchange defines the infraction:
 
 - **An outside reward**, such as money, cards, or prizes. This is Bribery as described in the original policy.
 - **Game actions.** In Multiplayer Tournaments, this is also Bribery (see **4.4B**).
