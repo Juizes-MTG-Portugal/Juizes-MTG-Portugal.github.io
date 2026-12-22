@@ -350,9 +350,11 @@ _Example: Arnold, Benjamin, Cam, and Durbin are playing in a Multiplayer Match. 
 
 **2.5B** In Multiplayer Tournaments, the decision to **Intentionally Draw a Match** must be unanimous among the **Players that are still playing the Match**. This means that **Players that lost the current Game** in the current Match, still **have a say in this decision**. In the situation where a Player left the play area and a new Game is about to start, that Player will be subject to potential tardiness penalties.
 
-**2.5C** In Multiplayer Tournaments, Players may not offer, encourage, or accept a deal that exchanges one or more Game actions for a Game or Match result. This includes agreements to take or withhold actions so that a Game or Match ends in a Draw, a specific Player wins, or a Player concedes. This is Bribery under [section 4.4 of the Multiplayer Addendum to the Infraction Procedure Guide](https://juizes-mtg-portugal.github.io/multiplayer-addendum-ipg), whether the exchange is explicit or implied, whether it involves one action or a sequence of actions, and regardless of whether an outside reward is offered or all Players agree.
+**2.5C** In Multiplayer Tournaments, Players may not offer, encourage, or accept a deal that exchanges one or more Game actions for a Game or Match result. This includes agreements to take or withhold actions so that a Game or Match ends in a Draw, a specific Player wins, or a Player concedes. This is Improperly Determining a Winner under [section 4.3 of the Multiplayer Addendum to the Infraction Procedure Guide](https://juizes-mtg-portugal.github.io/multiplayer-addendum-ipg), whether the deal is explicit or implied, whether it involves one action or a sequence of actions, and regardless of whether an outside reward is offered or all Players agree.
 
-An immediate proposal to Intentionally Draw a Game or Match, accepted unanimously as required by **2.5A** or **2.5B**, is not an exchange of Game actions for a result. Prize splits permitted by the Magic Tournament Rules are also allowed when they are not exchanged for a Game or Match result.
+The deal is what breaks this rule, not the Game actions. Countering a spell or holding back a win attempt is legal by itself. Once Players agree on the result beforehand, that agreement determines the result instead of the Game, and an agreement is not part of the Game.
+
+An immediate proposal to Intentionally Draw a Game or Match, accepted unanimously as required by **2.5A** or **2.5B**, is not an exchange of Game actions for a result: no Game action is taken because of it. Prize splits permitted by the Magic Tournament Rules are also allowed when they are not exchanged for a Game or Match result.
 
 _Examples:_
 
@@ -801,7 +803,7 @@ When proposing intentional draws, Players can discuss the terms and reveal hands
 
 **Collusion**: _Colluding with an Opponent in order to benefit them in the Tournament._
 
-Collusion shares its foundation with Bribery (see **2.5C**): a result, or the Game actions that lead to it, is obtained in exchange for a personal relationship, such as friendship or team loyalty, instead of a reward.
+Collusion shares its foundation with Bribery and with deals that exchange Game actions for a result (see **2.5C**): a result, or the Game actions that lead to it, is obtained in exchange for something other than competing. In Collusion that is a personal relationship, such as friendship or team loyalty.
 Collusion typically occurs when a Player intentionally takes an action that is detrimental to themselves in order to benefit an Opponent.
 It's not Collusion if the action is a result of a unintentional strategical error.
 Although players can share hidden information freely with one another, such act can be considered when investigating for Collusion.
@@ -826,7 +828,7 @@ It's not Spite Play if the action is a result of a unintentional strategical err
 
 In Multiplayer Tournaments, sometimes it will surface the idea that a Player is "Kingmaking" another Player. This notion of Kingmaking is only problematic if it falls under the category of Collusion or Spite Play. Otherwise, it can be a simple unintentional strategical error, and that's not regulated by Judges.
 
-Collusion, Spite Play, and plays suspected of being part of a deal that exchanges Game actions for a result (see **2.5C**) are all investigated with the same test: the Judge asks the Player to explain the strategic reasoning behind the suspicious play. A Player who can explain how the play makes sense as part of their own plan to reach their best outcome in the Game or the Tournament has not committed an infraction, even if the plan is a poor one. A Player who cannot justify the play, or whose reasoning relies on a personal relationship, an agreement about the result, or resentment towards an Opponent, has committed Collusion, Bribery, or Spite Play respectively.
+Collusion, Spite Play, and plays suspected of being part of a deal that exchanges Game actions for a result (see **2.5C**) are all investigated with the same test: the Judge asks the Player to explain the strategic reasoning behind the suspicious play. A Player who can explain how the play makes sense as part of their own plan to reach their best outcome in the Game or the Tournament has not committed an infraction, even if the plan is a poor one. A Player who cannot justify the play, or whose reasoning relies on a personal relationship, an agreement about the result, or resentment towards an Opponent, has committed Collusion, Improperly Determining a Winner, or Spite Play respectively.
 
 When investigating these matters, Judges need to take special attention to not reveal strategic information to Players at the table. An Opponent can potentially accuse a Player of Spite Play or Collusion in order to extract strategically relevant information from the Judge's ruling, for example:
 
