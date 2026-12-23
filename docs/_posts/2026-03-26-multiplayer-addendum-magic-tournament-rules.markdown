@@ -360,7 +360,7 @@ _Examples:_
 
 - _Alice proposes an intentional Draw, but Bob rejects it. Alice, Charlie, and Dani may not agree to use their interaction to eliminate Bob and then intentionally Draw the Game. They would be exchanging Game actions for a Draw._
 - _Alice and Bob agree not to attack each other this turn. This is allowed because they are not exchanging those actions for a Game or Match result._
-- _Charlie offers to stop Dani's win attempt if Alice and Bob agree that none of them will attempt to win until time is called. This is not allowed: an agreement to withhold actions until the Round ends is an exchange of Game actions for a Draw, even though the word "Draw" is never used. The same offer limited to a specific duration, such as until Charlie's next turn, is allowed._
+- _Charlie offers to stop Dani's win attempt if Alice and Bob agree that none of them will attempt to win until time is called. This is not allowed: an agreement to withhold actions until the Round ends is an exchange of Game actions for a Draw, even though the word "Draw" is never used. The same offer limited to a reasonable duration, such as until Charlie's next turn, is allowed._
 
 **2.5D** In Multiplayer Tournaments, when **Intentionally Drawing a Game** during a **Single Elimination** or otherwise untimed Round, there may be some restrictions in place to prevent the repetition of this process from extending the Tournament indefinitely. Check [Appendix B - Time Limits](#appendix-b--time-limits) for the recommended restrictions.
 
