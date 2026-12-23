@@ -983,7 +983,7 @@ the offense is repeated at a later time, the penalty is Disqualification and rem
 
 **Policy Additions** 
 
-**4.2A. Definition** In Multiplayer Tournaments, Colluding with an opponent is also an Unsporting Conduct - Major infraction. Misplays or suboptimal plays are not Collusion, Collusion require intention to do so.
+**4.2A. Definition** In Multiplayer Tournaments, Colluding with an opponent is also an Unsporting Conduct - Major infraction. Misplays or suboptimal plays are not Collusion, Collusion require intention to do so. Collusion shares its foundation with Bribery: a result, or the Game actions that lead to it, is obtained in exchange for a personal relationship instead of a reward (see **4.4A**).
 
 **4.2B. Definition** In Multiplayer Tournaments, performing a Spite Play against an opponent is also an Unsporting Conduct - Major infraction. Misplays or suboptimal plays are not Spite plays, Spite plays require intention to do so.
 
@@ -1038,6 +1038,25 @@ the offense is repeated at a later time, the penalty is Disqualification and rem
 
 1. In the Swiss portion of a Multiplayer Tournament with the requirement of playing a single Game, players agree to Draw and one of them suggests that since they still have 45 minutes left on the Round timer, that they should play another Game to determine the winner.
 
+**4.3B. Definition** In Multiplayer Tournaments, offering, encouraging, or accepting an agreement that exchanges one or more Game actions for a Game or Match result is also Unsporting Conduct - Improperly Determining a Winner. A result includes an intentional Draw, a specific Player winning, or a Player conceding.
+
+The agreement is the method that is not part of the current Game. The Game actions taken because of it, such as countering a spell or holding back a win attempt, may all be legal and are not the infraction by themselves. The infraction is that the result was settled by the deal before those actions were taken, so the Game no longer determines it. For this reason the offer is already the infraction, even if it is refused or the agreed actions are never taken. The agreement may be explicit or implied, may involve one action or a sequence of actions, and does not require an outside-the-game reward.
+
+The only agreement that may settle a result is an Intentional Draw proposed and unanimously accepted on the spot, with no Game actions attached to it (see [section 2.5 of the Multiplayer Addendum to the Magic Tournament Rules](https://juizes-mtg-portugal.github.io/multiplayer-addendum-mtr#25-conceding-or-intentionally-drawing-games-or-matches)). Nothing is exchanged for it, and no Game action is taken because of it.
+
+In-game agreements that do not exchange actions for a Game or Match result, such as agreeing not to attack one another this turn, are not Improperly Determining a Winner. They may still be investigated as Collusion under **4.2A**.
+
+This infraction shares its foundation with Bribery and Collusion: in all three, a result is obtained in exchange for something other than competing (see **4.4A**).
+
+**4.3B. Examples**
+
+1. Alice asks Bob and Charlie to use their interaction to eliminate Dani in exchange for agreeing to intentionally Draw afterward. This is Improperly Determining a Winner. Countering Dani's spells is legal; agreeing beforehand that the Game will end in a Draw is what determines the result outside of the Game.
+2. Charlie offers to stop Dani's win attempt if Alice and Bob agree that none of them will attempt to win until time is called. This is Improperly Determining a Winner even though the word "Draw" is never used: a Draw due to time is still a result, and it was settled by the agreement.
+3. Alice's hand is known to all Players and, with the current board state, she can win the Game on her next turn. Alice offers to hold back the actions that would win her the Game if the other Players agree to take, or not to take, specific Game actions. This is not Improperly Determining a Winner because Game actions are being exchanged for other Game actions, and the result is still left to the Game.
+4. Alice has been eliminated from the Game without any deal being involved. Bob, Charlie, and Dani then unanimously agree to intentionally Draw the Game. This is not Improperly Determining a Winner because no Game actions were exchanged for the Draw, and Alice no longer has a say in that decision.
+
+**4.3C. Investigation** An explicit offer to exchange Game actions for a Game or Match result is Improperly Determining a Winner by itself. When there is no explicit offer and a play is only suspected of being part of such an agreement, it is investigated in the same way as Collusion and Spite Play: the Judge asks the Player to explain the strategic reasoning behind the play (see [section 5.4 of the Multiplayer Addendum to the Magic Tournament Rules](https://juizes-mtg-portugal.github.io/multiplayer-addendum-mtr#54-unsporting-conduct)).
+
 ## 4.4. Unsporting Conduct — Bribery and Wagering
 
 <details markdown="0">
@@ -1084,15 +1103,11 @@ Bribery and wagering disrupt the integrity of the tournament and are strictly fo
 
 **Policy Additions**
 
-**4.4A. Definition and Philosophy** In Multiplayer Tournaments, offering, encouraging, or accepting an agreement that exchanges one or more in-game actions for a Game or Match result is also Bribery. The exchange may be explicit or implied, may involve one action or a sequence of actions, and does not require an outside-the-game reward. A result includes an intentional Draw, a specific Player winning, or a Player conceding.
+**4.4A. Philosophy** In Multiplayer Tournaments, a Game or Match result must be decided by competing with opponents in the game of Magic, with each Player pursuing their own best outcome. Bribery is the starting point for every infraction that breaks this principle: a result, or the Game actions that lead to it, is obtained in exchange for something other than competing. What is given in exchange defines the infraction and the section that handles it:
 
-In-game agreements that do not exchange actions for a Game or Match result, such as agreeing not to attack one another this turn, are not Bribery. They may still be investigated as Collusion under [4.2 Unsporting Conduct - Major](#42-unsporting-conduct--major).
-
-_Examples:_
-
-- _Alice asks Bob and Charlie to use their interaction to eliminate Dani in exchange for agreeing to intentionally Draw afterward. This is Bribery because they are exchanging Game actions for a Draw, even though no outside reward is offered._
-- _Alice's hand is known to all Players and, with the current board state, she can win the Game on her next turn. Alice offers to hold back the actions that would win her the Game if the other Players agree to take, or not to take, specific Game actions. This is not Bribery because Game actions are being exchanged for other Game actions, not for a Game or Match result._
-- _Alice has been eliminated from the Game without any deal being involved. Bob, Charlie, and Dani then unanimously agree to intentionally Draw the Game. This is not Bribery because no Game actions were exchanged for the Draw, and Alice no longer has a say in that decision (see [section 2.5 of the Multiplayer Addendum to the Magic Tournament Rules](https://juizes-mtg-portugal.github.io/multiplayer-addendum-mtr#25-conceding-or-intentionally-drawing-games-or-matches))._
+- **An outside reward**, such as money, cards, or prizes. This is Bribery, handled in this section as described in the original policy.
+- **Game actions.** A deal that trades Game actions for a Game or Match result is handled as Unsporting Conduct - Improperly Determining a Winner (see **4.3B**), because the deal, and not the Game, determines the result.
+- **A personal relationship**, such as friendship or team loyalty. This is Collusion, handled as Unsporting Conduct - Major (see **4.2A**), which keeps its own remedy and upgrade.
 
 # Credit
 
