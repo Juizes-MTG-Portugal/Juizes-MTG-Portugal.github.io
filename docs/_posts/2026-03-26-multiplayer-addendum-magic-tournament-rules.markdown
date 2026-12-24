@@ -13,9 +13,9 @@ permalink: multiplayer-addendum-mtr
 
 ---
 
-### Last updated on: December 24, 2026
-
 # Introduction
+
+**Last updated on: December 24, 2026**
 
 The Multiplayer Addendum to the Magic Tournament Rules exists to assist Judges who are working at any Rules Enforcement Level in Multiplayer Game Mode Tournaments. This document is written as a supplement to the Magic Tournament Rules and should be used in close conjunction with it. 
 

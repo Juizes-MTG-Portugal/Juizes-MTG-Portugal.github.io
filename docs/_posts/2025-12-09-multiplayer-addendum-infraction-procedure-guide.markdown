@@ -13,9 +13,9 @@ permalink: multiplayer-addendum-ipg
 
 ---
 
-### Last updated on: December 24, 2026
-
 # Introduction
+
+**Last updated on: December 24, 2026**
 
 The Multiplayer Addendum to the Infraction Procedure Guide exists to assist Judges who are working at Competitive or Professional Rules Enforcement Level in Multiplayer Game Mode Tournaments. This document is written as a supplement to the Infraction Procedure Guide and should be used in close conjunction with it and the Multiplayer Addendum to the Magic Tournament Rules. 
 
