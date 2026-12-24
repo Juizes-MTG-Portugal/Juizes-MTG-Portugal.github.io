@@ -11,6 +11,8 @@ permalink: multiplayer-addendum-mtr
 
 **DISCLAIMER: This is an unofficial rules document written by independent judges. This is not official Wizards of the Coast documentation.**
 
+**Last updated on: December 24, 2026**
+
 ---
 
 # Introduction

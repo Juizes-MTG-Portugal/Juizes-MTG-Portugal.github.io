@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Multiplayer Addendum to the Infraction Procedure Guide"
-date: 2026-12-25 1:00:00 +0000
+date: 2026-12-24 1:00:00 +0000
 categories: unofficial documents multiplayer competitive
 permalink: multiplayer-addendum-ipg
 ---
@@ -10,6 +10,8 @@ permalink: multiplayer-addendum-ipg
 {:toc}
 
 **DISCLAIMER: This is an unofficial rules document written by independent judges. This is not official Wizards of the Coast documentation.**
+
+**Last updated on: December 24, 2026**
 
 ---
 
