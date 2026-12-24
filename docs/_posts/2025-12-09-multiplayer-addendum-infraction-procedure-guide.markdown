@@ -9,9 +9,7 @@ permalink: multiplayer-addendum-ipg
 * This will become a table of contents (this text will be scrapped).
 {:toc}
 
-**DISCLAIMER: This is an unofficial rules document written by independent judges. This is not official Wizards of the Coast documentation.**
-
-**Last updated on: December 24, 2026**
+**DISCLAIMER: This is an unofficial rules document written by independent judges. This is not official Wizards of the Coast documentation. Last updated on: December 24, 2026**
 
 ---
 
